@@ -1,31 +1,27 @@
 {
   "username": "popkdodge",
-  "generated_at": "2026-12-05T15:39:24+00:00",
+  "generated_at": "2026-12-06T15:41:12+00:00",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 3641,
-  "active_days": 88,
+  "total_contributions": 3645,
+  "active_days": 89,
   "current_streak": {
-    "length": 69,
+    "length": 70,
     "start": "2026-09-28",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "longest_streak": {
-    "length": 69,
+    "length": 70,
     "start": "2026-09-28",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "best_day": {
     "date": "2026-10-02",
     "count": 170
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -76,45 +72,10 @@
     },
     {
       "month": "2026-12",
-      "total": 128
+      "total": 132
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1932,6 +1893,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 3,
       "level": 1
     }
